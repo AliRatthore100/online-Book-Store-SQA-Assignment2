@@ -1,0 +1,14 @@
+Test Case ID,Test Case Name,Description,Steps,Expected Result,Test Suite,Section,Priority
+TC-REG-01,Verify user registration with valid data,,"1. Navigate to Register page.
+2. Enter valid email, name, and strong password.
+3. Click 'Register'.","Account is successfully created, and user is redirected to dashboard.",Authentication & Registration Suite,User Accounts & Authentication,High
+TC-AUTH-02,Verify login with invalid credentials (Negative),,"1. Navigate to Login page.
+2. Enter unregistered email and wrong password.
+3. Click 'Login'.",System displays an error message: 'Invalid email or password.',Authentication & Registration Suite,User Accounts & Authentication,Medium
+TC-SRCH-03,Verify book search by valid title keyword,,"1. Enter book title in global search bar.
+2. Press Enter/Search.",System displays accurate matching book cards in results list.,Catalog & Search Suite,Catalog Browsing and Search,High
+TC-CART-04,Verify adding item to shopping cart,,"1. Open book details page.
+2. Click 'Add to Cart'.",Cart counter increments by 1 and confirmation toast appears.,Cart & Checkout Suite,Shopping Cart and Checkout,High
+TC-CHK-05,Verify checkout with empty cart (Negative),,1. Access checkout page with 0 items in cart.,System blocks checkout and displays a warning prompt.,Cart & Checkout Suite,Shopping Cart and Checkout,Medium
+TC-ORD-06,Verify order confirmation after successful payment,,"1. Complete valid payment details.
+2. Click 'Place Order'.",System displays confirmation screen with unique order ID and dispatches receipt email.,Cart & Checkout Suite,Shopping Cart and Checkout,High

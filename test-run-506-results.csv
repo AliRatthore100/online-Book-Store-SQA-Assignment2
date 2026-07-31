@@ -1,0 +1,7 @@
+id,testCaseId,testCaseNumber,testCaseName,status,duration,notes,logOutput
+exec-0,4502,1,TC-REG-01: Verify user registration with valid data,passed,12,,
+exec-1,4503,2,TC-AUTH-02: Verify login with invalid credentials (Negative),passed,8,,
+exec-2,4507,6,TC-ORD-06: Verify order confirmation after successful payment,passed,14,,
+exec-3,4504,3,TC-SRCH-03: Verify book search by valid title keyword,passed,9,,
+exec-4,4505,4,TC-CART-04: Verify adding item to shopping cart,passed,7,,
+exec-5,4506,5,TC-CHK-05: Verify checkout with empty cart (Negative),failed,25,"System allowed checkout progression despite the shopping cart item count being 0. Warning prompt failed to render, bypassing negative validation rules.",
